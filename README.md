@@ -1117,6 +1117,10 @@ NNLP (Workshop) 2023. 132–137. [[Paper](https://arxiv.org/abs/2309.11325)]
   ICLR 2024 [[Paper](https://openreview.net/pdf?id=SkEG9q1Rtw) ]
 ### 5.1.4 Cognitive-Related Biases
 
+- **Diffusion Large Language Models as Judges: Accuracy, Latency and Biases**  
+  
+  EACL 2027 [[Paper](https://arxiv.org/abs/2611.36705)] [[Code](https://github.com/epfl-mints/dllms-as-judges)]
+
 - **Large Language Models Can Be Easily Distracted by Irrelevant Context**  
   
   ICML 2023 [[Paper](https://openreview.net/forum?id=JSZmoN03Op)]
