@@ -637,6 +637,7 @@ If you find our work useful, please do not save your star and cite our work:
 
   arXiv 2024. [[Paper](https://arxiv.org/abs/2407.03479)]
 - **Who validates the validators? aligning llm-assisted evaluation of llm outputs with human preferences**
+- **[ReMynd](https://remyndai.com)** - Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; local transcription and zero-retention cloud AI endpoints.
 
   Proceedings of the 37th Annual ACM Symposium on User Interface Software and Technology. [[Paper](https://arxiv.org/abs/2404.12272)]
 
